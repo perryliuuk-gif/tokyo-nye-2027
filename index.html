@@ -113,6 +113,9 @@ ol.tl li:last-child:after{display:none}
 
 .tips li{margin:6px 0}
 .food h3{font-size:17px;margin:18px 0 8px;display:flex;align-items:center;gap:6px}
+.ftabs{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
+.ftabs button{font:inherit;font-size:14px;font-weight:700;padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.ftabs button.on{background:linear-gradient(135deg,#ff70a6,#ff9f1c);color:#fff;border-color:transparent}
 .shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:10px;box-shadow:0 4px 16px rgba(34,34,59,.05)}
 .shop .nm{font-weight:800;font-size:16px;line-height:1.35}
 .shop .jp{font-size:12.5px;color:var(--muted)}
@@ -263,7 +266,9 @@ footer{padding:20px 0 48px;color:var(--muted);font-size:13px;text-align:center}
 
 <!-- Food -->
 <section id="food" class="food">
-  <h2>🍽️ 飯店周邊美食</h2>
+  <h2>🍽️ 美食</h2>
+  <div class="ftabs" role="tablist"><button type="button" class="on" data-p="food-shinbashi">🏨 新橋・汐留（飯店周邊）</button><button type="button" data-p="food-shibuya">🛍️ 澀谷</button></div>
+<div class="fpanel" id="food-shinbashi">
   <p class="legend">以新橋・汐留一帶為主，飯店到 JR 新橋站約步行 7 分鐘。下方步行時間是各店到最近車站的距離。<br>
   <span class="n1 ok">🌙 12/26 第一晚可去</span>：12/26 是週六，約 21:00 後才到飯店，標這個的店家週六晚上營業到 22:00 以後。<br>
   年末營業請出發前再確認；查不到的資訊標 <span class="tag chk">待確認</span>。</p>
@@ -309,6 +314,97 @@ footer{padding:20px 0 48px;color:var(--muted);font-size:13px;text-align:center}
       <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E4%BB%A3+%E5%AE%87%E5%A5%88%E3%81%A8%E3%81%A8+%E6%96%B0%E6%A9%8B%E5%BA%97" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
 
   <p class="note">資料查詢日 2026/12/6，來源為 Gurunavi、OZmall、Retty、Hot Pepper、my-best、AppBank 等網站，請以店家最新公告為準。</p>
+</div>
+<div class="fpanel" id="food-shibuya" hidden>
+  <p class="legend">文章介紹的 18 間澀谷店家，依類型排列。12/27（日）會到澀谷（SHIBUYA SKY、PARCO 哆啦A夢店、青之洞窟），每張卡片都標了<b>週日有沒有開</b>，<span class="n1 ok">🗓️ 12/27 有開</span> 的可以當天順路吃。<br>
+  營業時間和預算是文章 2026/8 的資料，年末營業請出發前再確認；文章沒寫的資訊標 <span class="tag chk">待確認</span>。</p>
+
+  <h3>🍜 拉麵</h3>
+  <div class="shop"><div class="nm">拉麵 Hayashi</div><div class="jp">らーめん はやし</div>
+      <dl><dt>招牌</dt><dd>魚介＋豚骨雙湯頭拉麵</dd><dt>時間</dt><dd>11:30–15:30（湯頭售完為止）</dd><dt>公休</dt><dd>週三、週日、國定假日</dd><dt>預算</dt><dd>約 ¥1,000–1,500</dd><dt>交通</dt><dd>京王井之頭線澀谷站西口約 2 分、JR 澀谷站西口約 5 分</dd></dl>
+      <span class="n1 no">週日公休，12/27 不能去</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93+%E3%81%AF%E3%82%84%E3%81%97+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">中華麵店 喜樂</div><div class="jp">中華麺店 喜楽</div>
+      <dl><dt>招牌</dt><dd>炸紅蔥頭醬油拉麵</dd><dt>時間</dt><dd>11:30–20:30（依店家公告）</dd><dt>公休</dt><dd>週三</dd><dt>預算</dt><dd>約 ¥1,000–1,500</dd><dt>交通</dt><dd>神泉站約 7 分、JR 澀谷站八公口約 8 分</dd></dl>
+      <span class="n1 ok">🗓️ 12/27（日）有開</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E9%BA%BA%E5%BA%97+%E5%96%9C%E6%A5%BD+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">拉麵 USAGI</div><div class="jp">ラーメン うさぎ</div>
+      <dl><dt>招牌</dt><dd>無湯擔擔麵、松露醬油拉麵</dd><dt>時間</dt><dd>11:30–14:30（依時期調整）</dd><dt>公休</dt><dd>週六、週日、國定假日</dd><dt>預算</dt><dd>約 ¥900–1,800</dd><dt>交通</dt><dd>神泉站約 3 分、JR 澀谷站約 8 分</dd></dl>
+      <span class="n1 no">週末公休，12/27 不能去</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3+%E3%81%86%E3%81%95%E3%81%8E+%E7%A5%9E%E6%B3%89" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+
+  <h3>🥩 燒肉</h3>
+  <div class="shop"><div class="nm">Hirokiya Shibuya</div><div class="jp">ヒロキヤ渋谷</div>
+      <dl><dt>招牌</dt><dd>娛樂型燒肉：四種口味生牛肉（ユッケ）、午間限定生漢堡排</dd><dt>時間</dt><dd>午 12:00–15:00（LO 14:30）<br>晚 17:00–23:00（LO 22:30）</dd><dt>公休</dt><dd>全年無休（依店家公告）</dd><dt>預算</dt><dd>午 ¥2,000–3,000<br>晚 ¥6,000–9,000</dd><dt>交通</dt><dd>澀谷站 A2 出口約 4 分、JR 八公口約 4 分</dd></dl>
+      <span class="n1 ok">🗓️ 12/27 有開 · 和 PARCO 同在宇田川町，逛完適合吃晚餐</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E3%83%92%E3%83%AD%E3%82%AD%E3%83%A4+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">Beef Kitchen 澀谷店</div><div class="jp">極上黒毛和牛 本格焼肉 ビーフキッチン渋谷店</div>
+      <dl><dt>招牌</dt><dd>A5 黑毛和牛拼盤、厚切牛舌、配京都宇治蛋的和牛壽喜燒風燒肉</dd><dt>時間</dt><dd>平日 12:00–14:30、17:00–23:00<br>週六 12:00–23:00<br>週日 12:00–22:00</dd><dt>公休</dt><dd>全年無休（依店家公告）</dd><dt>預算</dt><dd>午 ¥3,000–4,000<br>晚 ¥6,000–8,000</dd><dt>交通</dt><dd>渋谷ストリーム 2F，澀谷站約 1 分</dd></dl>
+      <span class="n1 ok">🗓️ 12/27（日）有開，到 22:00</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%83%BC%E3%83%95%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3+%E6%B8%8B%E8%B0%B7%E5%BA%97" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">Takibiya 焚火家</div><div class="jp">肉のヒマラヤ 焚火家 渋谷店</div>
+      <dl><dt>招牌</dt><dd>炭火燒肉，招牌「肉之喜馬拉雅」（澳洲葡萄牛赤身大肉塊）</dd><dt>時間</dt><dd>平日 11:00–15:00（LO 14:15）、17:00–23:00（LO 22:15）<br>假日 11:00–23:00</dd><dt>公休</dt><dd>全年無休</dd><dt>預算</dt><dd>午 ¥1,000–2,000<br>晚 ¥6,000–8,000</dd><dt>交通</dt><dd>澀谷站 20a 出口約 1 分、JR 東口約 2 分</dd></dl>
+      <span class="n1 ok">🗓️ 12/27（日）有開，到 23:00</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E8%82%89%E3%81%AE%E3%83%92%E3%83%9E%E3%83%A9%E3%83%A4+%E7%84%9A%E7%81%AB%E5%AE%B6+%E6%B8%8B%E8%B0%B7%E5%BA%97" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+
+  <h3>🍣 壽司</h3>
+  <div class="shop"><div class="nm">鮨 Ajuuta</div><div class="jp">鮨 あじゅう田</div>
+      <dl><dt>招牌</dt><dd>江戶前壽司，主廚 OMAKASE，完全預約制</dd><dt>時間</dt><dd>18:00–22:30</dd><dt>公休</dt><dd>週日（依店家公告）</dd><dt>預算</dt><dd>OMAKASE 約 ¥33,000</dd><dt>交通</dt><dd>神泉站約 8 分、澀谷站約 7 分</dd></dl>
+      <span class="n1 no">週日公休，12/27 不能去</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E9%AE%A8+%E3%81%82%E3%81%98%E3%82%85%E3%81%86%E7%94%B0+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">梅丘壽司美登利 澀谷店</div><div class="jp">梅丘寿司の美登利総本店 渋谷店</div>
+      <dl><dt>招牌</dt><dd>平價排隊壽司：元祖穴子一本壽司、螃蟹味噌沙拉</dd><dt>時間</dt><dd>11:00–21:00（LO 20:30）</dd><dt>公休</dt><dd>1/1（依 MARK CITY 公告）</dd><dt>預算</dt><dd>午 ¥1,500–3,000<br>晚 ¥3,000–4,000</dd><dt>交通</dt><dd>渋谷マークシティ East 4F，澀谷站直通</dd></dl>
+      <span class="n1 ok">🗓️ 12/27（日）有開</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E4%B8%98%E5%AF%BF%E5%8F%B8%E3%81%AE%E7%BE%8E%E7%99%BB%E5%88%A9+%E6%B8%8B%E8%B0%B7%E5%BA%97" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">鮨 やじま</div><div class="jp">鮨 やじま</div>
+      <dl><dt>招牌</dt><dd>平價壽司，約 20 分鐘吃完；午間套餐約 ¥4,950（握壽司 10 貫、玉子、卷物），電話預約制</dd><dt>時間</dt><dd>11:30–14:00</dd><dt>公休</dt><dd>週一、週二</dd><dt>預算</dt><dd>約 ¥4,000–5,000</dd><dt>交通</dt><dd>JR 澀谷站南口約 5 分</dd></dl>
+      <span class="n1 ok">🗓️ 12/27 有開，但只有午餐（當天午餐排在三軒茶屋）</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E9%AE%A8+%E3%82%84%E3%81%98%E3%81%BE+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+
+  <h3>🍲 壽喜燒・涮涮鍋</h3>
+  <div class="shop"><div class="nm">松木家</div><div class="jp">松木家</div>
+      <dl><dt>招牌</dt><dd>1880 年創業的壽喜燒老店，國產黑毛和牛</dd><dt>時間</dt><dd>17:30–21:30</dd><dt>公休</dt><dd>週日、國定假日</dd><dt>預算</dt><dd>約 ¥8,000–10,000</dd><dt>交通</dt><dd>神泉站約 2 分、JR 澀谷站約 6 分</dd></dl>
+      <span class="n1 no">週日公休，12/27 不能去</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E6%9C%A8%E5%AE%B6+%E3%81%99%E3%81%8D%E7%84%BC%E3%81%8D+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">涮涮鍋 塚田 Scramble Square 店</div><div class="jp">しゃぶしゃぶ つかだ 渋谷スクランブルスクエア店</div>
+      <dl><dt>招牌</dt><dd>一人一鍋，黑毛和牛肩里肌與腹肉套餐，最後用湯煮拉麵收尾</dd><dt>時間</dt><dd>11:00–15:00、17:00–23:00</dd><dt>公休</dt><dd>1/1（依 Scramble Square 公告）</dd><dt>預算</dt><dd>午約 ¥3,000<br>晚 ¥5,000–6,000</dd><dt>交通</dt><dd>澀谷 Scramble Square 12F，JR 澀谷站直通</dd></dl>
+      <span class="n1 ok">🗓️ 12/27 有開 · 和 SHIBUYA SKY 同一棟，最順路</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6+%E3%81%A4%E3%81%8B%E3%81%A0+%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">廚 七代目松五郎</div><div class="jp">厨 七代目松五郎</div>
+      <dl><dt>招牌</dt><dd>涮涮鍋・居酒屋：乾式熟成黑毛和牛、多香味豚，一品料理多、葡萄酒 80 多款</dd><dt>時間</dt><dd>11:30–23:00（LO 22:00）</dd><dt>公休</dt><dd>全年無休（依店家公告）</dd><dt>預算</dt><dd>午 ¥1,000–2,000<br>晚 ¥4,500–6,000</dd><dt>交通</dt><dd>神泉站約 2 分、JR 澀谷站八公口約 5 分</dd></dl>
+      <span class="n1 ok">🗓️ 12/27（日）有開，到 23:00</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%8E%A8+%E4%B8%83%E4%BB%A3%E7%9B%AE%E6%9D%BE%E4%BA%94%E9%83%8E+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+
+  <h3>🐟 海鮮・魚定食</h3>
+  <div class="shop"><div class="nm">酒井商會</div><div class="jp">酒井商会</div>
+      <dl><dt>招牌</dt><dd>割烹：生魚片拼盤、雲仙火腿炸物、螃蟹鮭魚卵釜飯，配自然派葡萄酒與日本酒</dd><dt>時間</dt><dd>17:00–23:00（LO 21:30）</dd><dt>公休</dt><dd>週日、不定休</dd><dt>預算</dt><dd>約 ¥8,000–12,000</dd><dt>交通</dt><dd>JR 澀谷站新南口約 5 分</dd></dl>
+      <span class="n1 no">週日公休，12/27 不能去</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E9%85%92%E4%BA%95%E5%95%86%E4%BC%9A+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">KAIKAYA by the sea</div><div class="jp">開花屋</div>
+      <dl><dt>招牌</dt><dd>海鮮 Fusion：生魚片與海鮮拼盤、炭烤鮪魚下巴（鮪のカマ）</dd><dt>時間</dt><dd>17:00–22:30（LO 21:30）</dd><dt>公休</dt><dd>不固定</dd><dt>預算</dt><dd>約 ¥4,000–6,000</dd><dt>交通</dt><dd>神泉站約 2 分、JR 澀谷站約 8 分</dd></dl>
+      <span class="n1 no">不固定休，12/27 有沒有開 <span class="tag chk">待確認</span></span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=KAIKAYA+by+the+sea+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">奧澀 魚力</div><div class="jp">奥渋 魚力</div>
+      <dl><dt>招牌</dt><dd>魚定食老店：鯖魚味噌煮定食，白飯、味噌湯、羊栖菜可免費續</dd><dt>時間</dt><dd>11:00–17:00（週三 11:00–14:15）<br>晚上只接 4 人以上全預約宴會</dd><dt>公休</dt><dd>週日、國定假日</dd><dt>預算</dt><dd>午 ¥1,000–1,500</dd><dt>交通</dt><dd>代代木八幡站約 10 分、JR 澀谷站約 12–15 分</dd></dl>
+      <span class="n1 no">週日公休，12/27 不能去</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%A5%A5%E6%B8%8B+%E9%AD%9A%E5%8A%9B" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+
+  <h3>☕ 咖啡・甜點</h3>
+  <div class="shop"><div class="nm">Fuglen Tokyo</div><div class="jp">Fuglen Tokyo</div>
+      <dl><dt>招牌</dt><dd>北歐淺焙咖啡，晚上變雞尾酒吧（挪威烈酒調酒）</dd><dt>時間</dt><dd>週一二 7:00–23:00（LO 22:30）<br>週三–日・假日 7:00–翌 1:00（LO 0:30）</dd><dt>公休</dt><dd>全年無休（依店家公告）</dd><dt>預算</dt><dd>約 ¥800–1,800</dd><dt>交通</dt><dd>代代木公園站 2 號出口約 5 分、JR 澀谷站約 20 分</dd></dl>
+      <span class="n1 ok">🗓️ 12/27（日）有開，到翌 1:00</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=Fuglen+Tokyo+%E5%AF%8C%E3%83%B6%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">MICASADECO&CAFE 神宮前</div><div class="jp">MICASADECO&CAFE 神宮前</div>
+      <dl><dt>招牌</dt><dd>Ricotta 起司鬆餅，另有燉飯、Keema 咖哩、三明治、班尼迪克蛋</dd><dt>時間</dt><dd>平日 11:00–18:00（LO 17:00）<br>假日 10:00–19:00（LO 18:00）</dd><dt>公休</dt><dd>不定休</dd><dt>預算</dt><dd>約 ¥1,200–2,000</dd><dt>交通</dt><dd>明治神宮前站 7 號出口約 7 分、JR 澀谷站約 12 分</dd></dl>
+      <span class="n1 no">不定休，12/27 有沒有開 <span class="tag chk">待確認</span></span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=MICASADECO%26CAFE+%E7%A5%9E%E5%AE%AE%E5%89%8D" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+  <div class="shop"><div class="nm">澀谷西村水果 Parlour 道玄坂店</div><div class="jp">渋谷西村フルーツパーラー 道玄坂店</div>
+      <dl><dt>招牌</dt><dd>季節水果芭菲，一年換 7 次菜單</dd><dt>時間</dt><dd>週一–六 10:30–21:00（LO 20:20）<br>週日・假日 10:00–21:00（LO 20:20）</dd><dt>公休</dt><dd>全年無休</dd><dt>預算</dt><dd>約 ¥1,500–2,500</dd><dt>交通</dt><dd>JR 澀谷站八公口約 1–3 分</dd></dl>
+      <span class="n1 ok">🗓️ 12/27 有開 · 和 PARCO 同在宇田川町，逛街空檔吃芭菲</span>
+      <div style="margin-top:6px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E8%A5%BF%E6%9D%91%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC+%E9%81%93%E7%8E%84%E5%9D%82%E5%BA%97" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Google Maps</a></div></div>
+
+  <p class="note">資料來源：樂吃購！日本「2026澀谷美食推薦：拉麵、燒肉、壽司、壽喜燒到咖啡甜點必吃一次看」（2026/08/28 更新），<a href="https://tokyo.letsgojp.com/archives/644231/" target="_blank" rel="noopener">原文連結</a>。請以店家最新公告為準。</p>
+</div>
 </section>
 
 <!-- To-do -->
@@ -402,7 +498,8 @@ footer{padding:20px 0 48px;color:var(--muted);font-size:13px;text-align:center}
         <div class="places">
           <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E6%A8%AA%E4%B8%81" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>澀谷橫丁</a>
           <a class="map" href="https://www.google.com/maps/search/?api=1&query=MIYASHITA+PARK+%E6%B8%8B%E8%B0%B7" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>宮下公園</a>
-        </div></li>
+        </div>
+        <div class="det" style="margin-top:4px">🍽️ 週日有開的澀谷餐廳見 <a href="#food-shibuya">美食・澀谷分頁</a>（標「🗓️ 12/27 有開」的店）。</div></li>
       <li><span class="what">✨ 六本木 66 Plaza 燈飾</span> <span class="tag last">最後一天</span>
         <div class="det">飯後可去看，亮到 23:00。</div>
         <div class="places"><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA+66%E3%83%97%E3%83%A9%E3%82%B6" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>六本木新城 66 Plaza</a></div></li>
@@ -693,6 +790,17 @@ footer{padding:20px 0 48px;color:var(--muted);font-size:13px;text-align:center}
       box.scrollTo({left:Math.max(0,cx*r-box.clientWidth/2),behavior:"auto"});
     });
   });
+})();
+</script>
+<script>
+(function(){
+  function show(id){
+    document.querySelectorAll('.fpanel').forEach(function(p){p.hidden=(p.id!==id);});
+    document.querySelectorAll('.ftabs button').forEach(function(b){b.classList.toggle('on',b.dataset.p===id);});
+  }
+  document.querySelectorAll('.ftabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.p);});});
+  document.querySelectorAll('a[href="#food-shibuya"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show('food-shibuya');document.getElementById('food').scrollIntoView();});});
+  if(location.hash==='#food-shibuya'){show('food-shibuya');}
 })();
 </script>
 </body>
